@@ -1,0 +1,29 @@
+{
+  "name": "agentbridge-desktop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node cli.mjs start"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "description": "Local, project-scoped messaging and code review between Codex and Claude Code on macOS",
+  "license": "MIT",
+  "os": [
+    "darwin"
+  ],
+  "keywords": [
+    "mcp",
+    "macos",
+    "codex",
+    "claude-code",
+    "code-review"
+  ]
+}

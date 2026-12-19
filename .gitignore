@@ -1,0 +1,19 @@
+# Local credentials, journals and machine-specific client configuration
+.local/
+.codex/
+.claude/
+.mcp.json
+.pair.json
+.once*
+*.sqlite*
+*.db*
+*.sock
+*.log
+*.pem
+*.key
+.env*
+.npmrc
+docs/DEMO_REVIEW.json
+node_modules/
+coverage/
+.DS_Store
